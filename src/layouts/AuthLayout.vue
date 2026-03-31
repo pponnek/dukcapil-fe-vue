@@ -1,5 +1,7 @@
 <template>
   <UMain>
-    <RouterView />
+    <UContainer>
+      <RouterView />
+    </UContainer>
   </UMain>
 </template>

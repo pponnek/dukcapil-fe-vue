@@ -12,10 +12,10 @@ export default defineConfig({
     ui({
       colorMode: false,
       ui: {
-        colors: { primary: 'orange' }
+        colors: { primary: 'orange'}
       },
       theme: {
-        colors: ['primary', 'error']
+      colors: ['primary', 'secondary', 'success', 'info', 'warning', 'error', 'neutral']
       }
     }),
     vueDevTools(),
